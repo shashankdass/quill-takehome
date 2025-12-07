@@ -1,0 +1,6 @@
+name = "quill-takehome-worker"
+main = "src/index.ts"
+compatibility_date = "2024-12-05"
+
+[vars]
+# OPENAI_API_KEY = "your-key-here" # To be set via `wrangler secret put OPENAI_API_KEY` or locally in .dev.vars
